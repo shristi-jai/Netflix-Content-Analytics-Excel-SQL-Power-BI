@@ -53,3 +53,7 @@ To demonstrate practical Data Analyst skills by combining Excel, SQL, and Power 
 ## 👩‍💻 Created By
 Shristi Jaiswal
 Aspiring Data Analyst
+
+## 📈 Power BI Dashboard
+
+![Netflix Dashboard](Netflix%20Content%20Analytics%20Dashboard.png)

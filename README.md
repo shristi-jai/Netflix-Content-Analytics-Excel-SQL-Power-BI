@@ -25,10 +25,10 @@ The objective is to explore Netflix movies and TV shows, understand content dist
 - Data Exploration
 - Filtering and Sorting
 - Aggregate Functions
-- GROUP BY and HAVING
-- CASE Statements
+- GROUP BY and ORDER BY
+- Ranking with RANK()
 - Data Analysis Queries
--  Wrote 8 queries (WHERE, GROUP BY, HAVING, CASE WHEN, RANK()) on netflix_titles for post-2015 movies, top years, ratings, top genres, and rankings.
+- Wrote 10 queries (WHERE, GROUP BY, ORDER BY, LIMIT, RANK()) on netflix_titles for content types, ratings, top countries, categories, TV Show seasons and Indian movie directors.
 
 ### 3. Power BI
 - Interactive Dashboard
